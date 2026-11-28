@@ -299,7 +299,7 @@ cd distributed-rate-limiter
 
 
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - [gRPC](https://grpc.io/) - High-performance RPC framework
 - [Redis](https://redis.io/) - In-memory data structure store
