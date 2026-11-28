@@ -1,4 +1,4 @@
-# 🚀 Distributed Rate Limiter
+#  Distributed Rate Limiter
 
 A high-performance, distributed rate limiting system built with **C++**, **gRPC**, and **Redis** implementing the Token Bucket algorithm for API rate limiting.
 
@@ -6,7 +6,7 @@ A high-performance, distributed rate limiting system built with **C++**, **gRPC*
 ![C++](https://img.shields.io/badge/C%2B%2B-17-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Features](#features)
 - [Architecture](#architecture)
@@ -20,17 +20,17 @@ A high-performance, distributed rate limiting system built with **C++**, **gRPC*
 - [Configuration](#configuration)
 - [Contributing](#contributing)
 
-## ✨ Features
+##  Features
 
-- **🔄 Token Bucket Algorithm**: Smooth rate limiting with burst handling
-- **🌐 Distributed**: Redis-backed for consistency across multiple instances
-- **⚡ High Performance**: Sub-millisecond latency (200-300μs per request)
-- **🔒 Atomic Operations**: Lua scripts prevent race conditions
-- **📊 Real-time Monitoring**: Request timing and token tracking
-- **🔧 Configurable**: Adjustable capacity and refill rates
-- **🐍 Multi-Language Support**: C++ and Python clients included
+- ** Token Bucket Algorithm**: Smooth rate limiting with burst handling
+- ** Distributed**: Redis-backed for consistency across multiple instances
+- ** High Performance**: Sub-millisecond latency (200-300μs per request)
+- ** Atomic Operations**: Lua scripts prevent race conditions
+- ** Real-time Monitoring**: Request timing and token tracking
+- ** Configurable**: Adjustable capacity and refill rates
+- ** Multi-Language Support**: C++ and Python clients included
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌─────────────────┐    gRPC    ┌─────────────────┐    Redis    ┌─────────────────┐
@@ -46,7 +46,7 @@ A high-performance, distributed rate limiting system built with **C++**, **gRPC*
 3. **Token Bucket Algorithm**: Calculates tokens based on time elapsed
 4. **Clients**: Test clients in C++ and Python
 
-## 🛠️ Technologies
+##  Technologies
 
 - **Language**: C++17
 - **RPC Framework**: gRPC + Protocol Buffers
@@ -54,7 +54,7 @@ A high-performance, distributed rate limiting system built with **C++**, **gRPC*
 - **Build System**: CMake
 - **Testing**: Python grpcio client
 
-## 🚀 Quick Start
+##  Quick Start
 
 ```bash
 # Clone the repository
@@ -77,7 +77,7 @@ cd ..
 python3 python_client.py
 ```
 
-## 📦 Installation
+##  Installation
 
 ### Prerequisites
 
@@ -113,7 +113,7 @@ make
 ls -la ratelimiter_server ratelimiter_client
 ```
 
-## 🎯 Usage
+##  Usage
 
 ### Starting the Server
 
@@ -171,7 +171,7 @@ Request ALLOWED for user python_client. Remaining tokens: 99
 Time taken per request: 275 microseconds
 ```
 
-## 🧪 Testing
+##  Testing
 
 ### Automated Testing
 
@@ -213,7 +213,7 @@ brew install grpcurl
 grpcurl -plaintext -d '{"user_id": "test_user"}' localhost:50051 ratelimiter.RateLimiter/CheckLimit
 ```
 
-## ⚡ Performance
+##  Performance
 
 ### Benchmark Results
 
@@ -231,7 +231,7 @@ grpcurl -plaintext -d '{"user_id": "test_user"}' localhost:50051 ratelimiter.Rat
 | Token Calculation | 20-50 | 10-20% |
 | Response Serialization | 30-50 | 15-20% |
 
-## 📚 API Reference
+##  API Reference
 
 ### gRPC Service
 
@@ -260,7 +260,7 @@ message RateLimitResponse {
 | `redis_port` | 6379 | Redis server port |
 | `server_port` | 50051 | gRPC server port |
 
-## ⚙️ Configuration
+##  Configuration
 
 ### Environment Variables
 
@@ -279,13 +279,6 @@ The system automatically creates Redis hashes with the format:
 HSET ratelimit:user_id tokens 95 last_refill 1640995200
 ```
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
 ### Development Setup
 
@@ -311,14 +304,4 @@ cd distributed-rate-limiter
 - [gRPC](https://grpc.io/) - High-performance RPC framework
 - [Redis](https://redis.io/) - In-memory data structure store
 - [Protocol Buffers](https://developers.google.com/protocol-buffers) - Data serialization
-
-## 📞 Support
-
-For questions or issues:
-- Open a [GitHub Issue](https://github.com/yourusername/distributed-rate-limiter/issues)
-- Check the [Wiki](https://github.com/yourusername/distributed-rate-limiter/wiki) for documentation
-
----
-
-**Star this repository** ⭐ if you found it helpful!
 
